@@ -35,10 +35,7 @@ export default function MemoLandingPage() {
       <nav className="sticky top-0 z-50 bg-[#FAF9FF]/80 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <a href="#" className="flex items-center gap-2 text-xl font-bold tracking-tight text-[#0F172A]">
-            <div className="w-7 h-7 rounded-lg bg-[#6338F6] flex items-center justify-center text-white text-xs font-black shadow-sm">
-              ░
-            </div>
-            memo.ai
+            rebonize.ai
           </a>
 
           <div className="hidden md:flex items-center gap-10 text-sm font-medium text-slate-600">
@@ -80,13 +77,6 @@ export default function MemoLandingPage() {
         <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-[#E2D5FF] rounded-full blur-3xl -z-20 opacity-50 pointer-events-none" />
 
         <div className="max-w-7xl mx-auto">
-          {/* Top Badge */}
-          <div className="flex justify-center mb-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EFE9FF] text-[#6338F6] text-xs font-semibold">
-              <HiSparkles className="w-4 h-4 text-[#6338F6]" />
-              <span>Top AI on Tech Companies</span>
-            </div>
-          </div>
 
           {/* Main Headline */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-[#0F172A] tracking-tight leading-[1.1] text-center max-w-4xl mx-auto mb-16">
@@ -99,7 +89,7 @@ export default function MemoLandingPage() {
             {/* Left Column */}
             <div className="lg:col-span-4 space-y-6">
               <p className="text-slate-600 text-base md:text-lg leading-relaxed font-normal">
-                With Memo AI, you can summarize and take a note of your meetings.
+                With Rebonize AI, you can summarize and take a note of your meetings.
               </p>
               <div className="flex flex-wrap items-center gap-4">
                 <button className="bg-[#6338F6] hover:bg-[#5229E0] text-white font-semibold px-7 py-3 rounded-full text-sm shadow-lg shadow-[#6338F6]/25 transition-all">
@@ -152,19 +142,8 @@ export default function MemoLandingPage() {
 
                 </div>
 
-                {/* Floating Overlaid Badge 1 (Top Left) */}
-                <div className="absolute -top-6 -left-12 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl shadow-purple-900/10 hidden sm:block w-48 z-20">
-                  <div className="text-[10px] text-slate-500 font-semibold mb-2">Speaking Time Distribution</div>
-                  <div className="flex items-end gap-1.5 h-10 justify-between px-1">
-                    <div className="bg-[#EFE9FF] w-2.5 rounded-t h-[40%]"></div>
-                    <div className="bg-[#6338F6] w-2.5 rounded-t h-[90%]"></div>
-                    <div className="bg-[#EFE9FF] w-2.5 rounded-t h-[60%]"></div>
-                    <div className="bg-[#6338F6] w-2.5 rounded-t h-[100%]"></div>
-                  </div>
-                </div>
-
                 {/* Floating Overlaid Badge 2 (Top Right) */}
-                <div className="absolute top-8 -right-14 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl shadow-purple-900/10 hidden sm:block w-52 z-20 text-[10px] space-y-1">
+                <div className="absolute top-8 -right-14 bg-[#F4F0FF] backdrop-blur-md p-3.5 rounded-2xl shadow-xl shadow-purple-900/10 hidden sm:block w-52 z-20 text-[10px] space-y-1">
                   <div className="font-bold text-[#6338F6] flex items-center gap-1">
                     <HiSparkles /> Summary
                   </div>
@@ -173,7 +152,6 @@ export default function MemoLandingPage() {
                     Q4 Marketing Plan Discussion with focus on Holiday Promotions.
                   </p>
                 </div>
-
               </div>
             </div>
 
@@ -208,10 +186,10 @@ export default function MemoLandingPage() {
 
           {/* Brand Logos Bar */}
           <div className="mt-20 pt-8 flex flex-wrap items-center justify-center gap-10 md:gap-16 opacity-80">
-            <img src="https://placehold.co/120x35/transparent/1e293b?text=ClickUp" alt="ClickUp Logo" className="h-7 object-contain" />
-            <img src="https://placehold.co/100x35/transparent/1e293b?text=zoom" alt="Zoom Logo" className="h-7 object-contain" />
-            <img src="https://placehold.co/120x35/transparent/1e293b?text=Google+Meet" alt="Google Meet Logo" className="h-7 object-contain" />
-            <img src="https://placehold.co/100x35/transparent/1e293b?text=Slack" alt="Slack Logo" className="h-7 object-contain" />
+            <img src="https://placehold.co/120x35/transparent/1e293b?text=ClickUp" alt="ClickUp Logo" className="h-10 object-contain" />
+            <img src="https://placehold.co/100x35/transparent/1e293b?text=zoom" alt="Zoom Logo" className="h-10 object-contain" />
+            <img src="https://placehold.co/120x35/transparent/1e293b?text=Google+Meet" alt="Google Meet Logo" className="h-10 object-contain" />
+            <img src="https://placehold.co/100x35/transparent/1e293b?text=Slack" alt="Slack Logo" className="h-10 object-contain" />
           </div>
         </div>
       </section>
@@ -233,7 +211,7 @@ export default function MemoLandingPage() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
           
           {/* Feature Image */}
-          <div className="md:col-span-4 rounded-3xl overflow-hidden bg-slate-200 min-h-[280px]">
+          <div className="md:col-span-7 rounded-3xl overflow-hidden bg-slate-200 min-h-[280px]">
             <img 
               src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" 
               alt="Working Team" 
@@ -242,30 +220,16 @@ export default function MemoLandingPage() {
           </div>
 
           {/* Integration Card */}
-          <div className="md:col-span-4 bg-[#F4F0FF] p-8 rounded-3xl flex flex-col justify-between">
+          <div className="md:col-span-5 bg-[#F4F0FF] p-8 rounded-3xl flex flex-col justify-between">
             <div>
               <h3 className="text-xl font-bold text-[#0F172A] mb-2">Integration</h3>
-              <p className="text-slate-500 text-sm">Memo Integrated with Many Meeting App</p>
+              <p className="text-slate-500 text-sm">Rebonize Integrated with Many Meeting App</p>
             </div>
             <div className="flex items-center justify-between pt-8">
-              <img src="https://placehold.co/40x40/6338F6/ffffff?text=Teams" alt="MS Teams" className="w-10 h-10 rounded-full shadow-sm" />
-              <img src="https://placehold.co/40x40/2D8CFF/ffffff?text=Zoom" alt="Zoom" className="w-10 h-10 rounded-full shadow-sm" />
-              <img src="https://placehold.co/40x40/4A154B/ffffff?text=Slack" alt="Slack" className="w-10 h-10 rounded-full shadow-sm" />
-              <img src="https://placehold.co/40x40/00832D/ffffff?text=Meet" alt="Google Meet" className="w-10 h-10 rounded-full shadow-sm" />
-            </div>
-          </div>
-
-          {/* 500K+ Users Card with Globe Background */}
-          <div className="md:col-span-4 rounded-3xl relative overflow-hidden flex flex-col justify-between p-8 text-white shadow-xl shadow-[#6338F6]/20 min-h-[280px]">
-            <div 
-              className="absolute inset-0 bg-cover bg-center -z-20"
-              style={{ backgroundImage: `url('${GLOBE_BG_IMAGE}')` }}
-            />
-            {/* <div className="absolute inset-0 bg-[#6338F6]/85 -z-10" /> */}
-
-            <div className="relative z-10">
-              <h3 className="text-5xl font-extrabold mb-2">500K+</h3>
-              <p className="text-black text-sm font-medium">Active User Around The World</p>
+              <img src="https://placehold.co/40x40/6338F6/ffffff?text=Teams" alt="MS Teams" className="w-15 h-15 rounded-full shadow-sm" />
+              <img src="https://placehold.co/40x40/2D8CFF/ffffff?text=Zoom" alt="Zoom" className="w-15 h-15 rounded-full shadow-sm" />
+              <img src="https://placehold.co/40x40/4A154B/ffffff?text=Slack" alt="Slack" className="w-15 h-15 rounded-full shadow-sm" />
+              <img src="https://placehold.co/40x40/00832D/ffffff?text=Meet" alt="Google Meet" className="w-15 h-15 rounded-full shadow-sm" />
             </div>
           </div>
 
@@ -310,7 +274,7 @@ export default function MemoLandingPage() {
               className="w-full h-[450px] object-cover" 
             />
             
-            <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg max-w-xs text-xs hidden sm:block">
+            <div className="absolute top-6 left-6 bg-white backdrop-blur-md p-4 rounded-2xl shadow-lg max-w-xs text-xs hidden sm:block">
               <div className="flex items-center gap-2 mb-2 text-[#6338F6] font-bold">
                 <FaMicrophone /> Hearing...
               </div>
@@ -319,7 +283,7 @@ export default function MemoLandingPage() {
               </p>
             </div>
 
-            <div className="absolute bottom-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg text-xs hidden sm:block">
+            <div className="absolute bottom-6 right-6 bg-white backdrop-blur-md p-4 rounded-2xl shadow-lg text-xs hidden sm:block">
               <div className="font-bold text-[#0F172A] mb-1">On Progress Meeting</div>
               <div className="text-slate-500 text-[11px] mb-3">Annual Meeting - Q4 Meetings...</div>
               <div className="flex items-center gap-2">
@@ -348,7 +312,7 @@ export default function MemoLandingPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
             {
-              quote: "Memo AI transformed how our product team tracks action items after daily standups. It saves us at least 5 hours a week!",
+              quote: "Rebonize AI transformed how our product team tracks action items after daily standups. It saves us at least 5 hours a week!",
               author: "Sarah Jenkins",
               role: "Product Lead at TechFlow",
               avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
@@ -395,7 +359,7 @@ export default function MemoLandingPage() {
               PRICING
             </span>
             <h2 className="text-3xl md:text-4xl font-extrabold text-[#0F172A] mb-4">
-              Prices for Memo Service
+              Prices for Rebonize Service
             </h2>
             <p className="text-slate-500 text-sm">
               Choose the service that suits your needs, from personal needs to enterprises
@@ -477,13 +441,13 @@ export default function MemoLandingPage() {
               <div className="w-6 h-6 rounded bg-[#6338F6] text-white flex items-center justify-center text-xs font-black">
                 ░
               </div>
-              memo.ai
+              rebonize.ai
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold leading-tight">
               Ready to Transform Your Meetings?
             </h2>
             <p className="text-slate-400 text-sm max-w-lg leading-relaxed">
-              Stop letting valuable insights slip through the cracks. Start capturing the complete picture with Memo AI. Try it free for 14 days.
+              Stop letting valuable insights slip through the cracks. Start capturing the complete picture with Rebonize AI. Try it free for 14 days.
             </p>
             <button className="bg-[#6338F6] hover:bg-[#5229E0] text-white font-bold px-8 py-3.5 rounded-full text-sm transition-all shadow-lg shadow-[#6338F6]/30">
               Try for free
@@ -520,10 +484,7 @@ export default function MemoLandingPage() {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-8 text-xs pb-12">
             <div className="col-span-2 space-y-4">
               <div className="flex items-center gap-2 font-bold text-base text-[#0F172A]">
-                <div className="w-6 h-6 rounded bg-[#6338F6] text-white flex items-center justify-center text-xs">
-                  ░
-                </div>
-                memo.ai
+                rebonize.ai
               </div>
               <p className="text-slate-400 text-xs max-w-xs leading-relaxed">
                 Empowering modern teams with AI-driven meeting intelligence, action tracking, and real-time notes.
@@ -562,7 +523,7 @@ export default function MemoLandingPage() {
 
           {/* Copyright */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-            <div>© 2024 Memo.ai, LLC. All rights reserved.</div>
+            <div>© 2024 Rebonize.ai, LLC. All rights reserved.</div>
             <div className="flex items-center gap-5 text-slate-400">
               <a href="#" className="hover:text-[#6338F6]"><FaXTwitter size={15} /></a>
               <a href="#" className="hover:text-[#6338F6]"><FaLinkedin size={15} /></a>
